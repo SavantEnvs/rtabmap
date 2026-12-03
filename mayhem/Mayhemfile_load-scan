@@ -1,0 +1,9 @@
+project: savantenvs/rtabmap
+target: load-scan
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/load-scan/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_load_scan
+    libfuzzer: true
+    timeout: 10
