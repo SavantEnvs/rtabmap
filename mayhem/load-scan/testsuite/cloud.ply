@@ -1,0 +1,13 @@
+ply
+format ascii 1.0
+element vertex 3
+property float x
+property float y
+property float z
+property uchar red
+property uchar green
+property uchar blue
+end_header
+1 2 0.5 10 20 30
+-1.5 0.25 0 10 20 30
+3 -2 1.5 10 20 30

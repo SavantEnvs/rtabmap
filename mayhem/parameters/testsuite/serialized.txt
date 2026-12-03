@@ -1,0 +1,1 @@
+Kp/MaxFeatures:500;Rtabmap/DetectionRate:2;Mem/STMSize:30;RGBD/Enabled:true;Vis/MinInliers:15.5

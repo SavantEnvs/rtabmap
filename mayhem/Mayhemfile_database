@@ -1,0 +1,11 @@
+project: savantenvs/rtabmap
+target: database
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/database/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_database
+    libfuzzer: true
+    # the seed map .db is 81920 bytes, above Mayhem's default 8192-byte test-case cap
+    max_length: 262144
+    timeout: 10

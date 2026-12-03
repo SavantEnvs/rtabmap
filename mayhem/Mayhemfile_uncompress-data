@@ -1,0 +1,9 @@
+project: savantenvs/rtabmap
+target: uncompress-data
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/uncompress-data/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_uncompress_data
+    libfuzzer: true
+    timeout: 10

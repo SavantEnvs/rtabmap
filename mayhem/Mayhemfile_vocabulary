@@ -1,0 +1,9 @@
+project: savantenvs/rtabmap
+target: vocabulary
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/vocabulary/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_vocabulary
+    libfuzzer: true
+    timeout: 10

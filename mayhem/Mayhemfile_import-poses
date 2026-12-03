@@ -1,0 +1,9 @@
+project: savantenvs/rtabmap
+target: import-poses
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/import-poses/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_import_poses
+    libfuzzer: true
+    timeout: 10
